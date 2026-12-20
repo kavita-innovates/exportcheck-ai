@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "ExportCheck AI",
+  "short_name": "ExportCheck",
+  "description": "Pre-check export documents and identify missing fields and inconsistencies.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
