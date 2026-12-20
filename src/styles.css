@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #f4f6f8;
+  --color-card: #ffffff;
+  --color-navy: #0b1f3a;
+  --color-navy-soft: #16324f;
+  --color-teal: #0f766e;
+  --color-teal-soft: #e7f4f2;
+  --color-ink: #122033;
+  --color-muted: #5c6b7a;
+  --color-faint: #8b97a3;
+  --color-line: #e3e8ee;
+  --color-warn: #9a6700;
+  --color-warn-soft: #fbf3e4;
+  --color-bad: #9f2d2d;
+  --color-bad-soft: #f8ecec;
+  --color-ok: #0f766e;
+  --color-ok-soft: #e7f4f2;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  --shadow-card: 0 0 0 1px rgb(11 31 58 / 0.06), 0 10px 30px -18px rgb(11 31 58 / 0.35);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
